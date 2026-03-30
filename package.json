@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/project-CodeNex1/",
+    "build": "vite build --base=/html_css_128_DimeHetMax/",
     "preview": "vite preview"
   },
   "devDependencies": {
